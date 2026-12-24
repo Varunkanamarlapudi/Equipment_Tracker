@@ -38,6 +38,11 @@ A small equipment inventory app built with React, Express, SQLite, and Socket.IO
 
    Open the Vite URL (usually `http://localhost:5173`). Vite proxies `/api` and `/socket.io` to port 3000, including WebSocket traffic.
 
+## Demo login
+
+- Username: `demo`
+- Password: `EquipmentDemo2026!`
+
 ## Docker
 
 Copy the example environment file and replace the sample credentials and secret:
